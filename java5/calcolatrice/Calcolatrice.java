@@ -253,7 +253,7 @@ class Calcolatrice {
     return (Double.parseDouble(oper[0]));
   }
 }
-
+/*
 class Principale {
   public static void main(String args[]) throws NumberFormatException {
     String espressione = "";
@@ -265,3 +265,4 @@ class Principale {
     System.out.println("Il risultato è " + risultato);
   }
 }
+*/
